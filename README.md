@@ -13,3 +13,4 @@ The Weather Dashboard is a user-friendly, browser-based weather application desi
 ### Screenshot
 ![image](https://github.com/arati6521/WeatherApplication/assets/150446306/9d7b9d1a-8328-47e0-8b98-00eca62f2a01)
 
+# weather-report
